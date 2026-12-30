@@ -1,0 +1,15 @@
+# IDE
+.idea/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Build
+*.exe
+*.obj
+*.pdb
+*.ilk
+x64/
+Debug/
+Release/

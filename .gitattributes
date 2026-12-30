@@ -1,0 +1,4 @@
+# 저장소에는 UTF-8로, 작업 폴더에는 CP949로 저장 (GitHub에서 한글이 보이도록)
+student-management/*.txt text working-tree-encoding=CP949 eol=crlf
+*.c text
+*.h text
