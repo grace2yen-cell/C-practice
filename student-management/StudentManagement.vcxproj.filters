@@ -15,11 +15,11 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="class.c"><Filter>소스 파일</Filter></ClCompile>
-    <ClCompile Include="exam.c"><Filter>소스 파일</Filter></ClCompile>
-    <ClCompile Include="student.c"><Filter>소스 파일</Filter></ClCompile>
-    <ClInclude Include="exam.h"><Filter>헤더 파일</Filter></ClInclude>
-    <ClInclude Include="student.h"><Filter>헤더 파일</Filter></ClInclude>
+    <ClCompile Include="src\class.c"><Filter>소스 파일</Filter></ClCompile>
+    <ClCompile Include="src\exam.c"><Filter>소스 파일</Filter></ClCompile>
+    <ClCompile Include="src\student.c"><Filter>소스 파일</Filter></ClCompile>
+    <ClInclude Include="src\exam.h"><Filter>헤더 파일</Filter></ClInclude>
+    <ClInclude Include="src\student.h"><Filter>헤더 파일</Filter></ClInclude>
     <Text Include="exam.txt" />
     <Text Include="students.txt" />
   </ItemGroup>

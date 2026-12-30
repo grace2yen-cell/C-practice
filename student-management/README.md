@@ -54,7 +54,7 @@ C 언어를 배우며 만든 학습용 프로젝트입니다. (2023)
 **x64 Native Tools Command Prompt for VS 2022**를 열고 이 폴더에서 실행합니다.
 
 ```bat
-cl /Fe:student.exe class.c student.c exam.c
+cl /Fe:student.exe src\class.c src\student.c src\exam.c
 student.exe
 ```
 
@@ -66,9 +66,9 @@ student.exe
 
 | 파일 | 역할 |
 | --- | --- |
-| `class.c` | `main` 함수, 명령어 처리 |
-| `student.c`, `student.h` | 학생 정보 읽기, 추가, 삭제, 정렬, 저장 |
-| `exam.c`, `exam.h` | 성적 읽기, 평균·학점 계산, 출력 |
+| `src/class.c` | `main` 함수, 명령어 처리 |
+| `src/student.c`, `src/student.h` | 학생 정보 읽기, 추가, 삭제, 정렬, 저장 |
+| `src/exam.c`, `src/exam.h` | 성적 읽기, 평균·학점 계산, 출력 |
 | `StudentManagement.sln`, `StudentManagement.vcxproj`, `StudentManagement.vcxproj.filters` | Visual Studio 솔루션과 프로젝트 파일 |
 | `students.txt` | 학생 데이터 (예시) |
 | `exam.txt` | 시험 성적 데이터 (예시) |

@@ -132,13 +132,13 @@
   </ItemDefinitionGroup>
 
   <ItemGroup>
-    <ClCompile Include="class.c" />
-    <ClCompile Include="exam.c" />
-    <ClCompile Include="student.c" />
+    <ClCompile Include="src\class.c" />
+    <ClCompile Include="src\exam.c" />
+    <ClCompile Include="src\student.c" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="exam.h" />
-    <ClInclude Include="student.h" />
+    <ClInclude Include="src\exam.h" />
+    <ClInclude Include="src\student.h" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="exam.txt" />
